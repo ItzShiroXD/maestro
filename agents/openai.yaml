@@ -1,0 +1,4 @@
+interface:
+  display_name: "Maestro"
+  short_description: "Compose original game music and sound effects"
+  default_prompt: "Use $maestro to compose, render and check an original music cue or a set of sound effects for my game."
